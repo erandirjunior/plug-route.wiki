@@ -1,3 +1,16 @@
+## Here's a basic usage example:
+```php
+use \PlugRoute\PlugRoute;
+
+$route = new PlugRoute();
+
+$route->get('/', function() {
+    echo 'basic route';
+});
+
+$route->on();
+``` 
+
 ## Adicionando rotas
 > Rotas do tipo **GET**
 ```php
