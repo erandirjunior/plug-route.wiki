@@ -26,6 +26,13 @@ $route->post('/', function() {
 });
 ```
 
+> Routes Type **GET/POST**
+```php
+$route->any('/home', function() {
+    echo 'Use when requests are types GET and POST';
+});
+```
+
 ## Defining dynamic routes
 ```php
 $route->get('/{something}', function() {
@@ -36,6 +43,7 @@ $route->get('/{something}/test/{something}', function() {
     echo 'other dynamic route';
 });
 ```
+
 ## Route group
 ```php
 $route->group('/news', function($route) {
