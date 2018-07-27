@@ -12,21 +12,21 @@ $route->on();
 ``` 
 
 ## Additing routes
-> Routes Type **GET**
+> Route Type **GET**
 ```php
 $route->get('/', function() {
     echo 'Hello!!';
 });
 ```
 
-> Routes Type **POST**
+> Route Type **POST**
 ```php
 $route->post('/', function() {
     echo 'Hello!!';
 });
 ```
 
-> Routes Type **GET/POST**
+> Route Type **ANY** accept requet **GET/POST**
 ```php
 $route->any('/home', function() {
     echo 'Use when requests are types GET and POST';
