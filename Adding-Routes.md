@@ -52,7 +52,7 @@ $route->get('/{something}', function($data) {
 
 // /news/games/sport
 $route->get('/news/{value1}/{value2}', function($data) {
-    var_dump($data); //array (size=2) 0 => string 'a' (length=1) 1 => string 'a' (length=1)*
+    var_dump($data); //array (size=2) 0 => string 'games' (length=1) 1 => string 'sport' (length=1)*
 });
 ```
 ###### * Return with xdebug installed.
