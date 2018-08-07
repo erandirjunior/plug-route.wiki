@@ -44,6 +44,19 @@ $route->get('/{something}/test/{something}', function() {
 });
 ```
 
+## Getting values
+```php
+$route->get('/{something}', function($data) {
+    var_dump($data); // array (size=1) 0 => string 'something' (length=5)*
+});
+
+// /news/games/sport
+$route->get('/news/{value1}/{value2}', function($data) {
+    var_dump($data); //array (size=2) 0 => string 'a' (length=1) 1 => string 'a' (length=1)*
+});
+```
+###### * Return with xdebug installed.
+
 ## Route group
 ```php
 $route->group('/news', function($route) {
